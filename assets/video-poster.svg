@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#1f3148"/>
+  <rect x="90" y="80" width="780" height="380" rx="8" fill="#e8f6f7"/>
+  <circle cx="480" cy="270" r="84" fill="#d1495b"/>
+  <path d="M455 225l95 45-95 45z" fill="#fff"/>
+  <text x="480" y="410" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#1f3148">Community Event Invite</text>
+</svg>

@@ -1,0 +1,9 @@
+@use "variables";
+
+/* Example Sass entrypoint for Bootstrap customization exercises.
+   With Bootstrap installed through npm, import Bootstrap after variable overrides. */
+/* @import "../node_modules/bootstrap/scss/bootstrap"; */
+
+.custom-primary-sample {
+  color: variables.$primary;
+}

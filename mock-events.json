@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Morning Wellness Clinic",
+    "date": "2026-06-20",
+    "category": "Wellness",
+    "location": "North Hall",
+    "seats": 24,
+    "fee": "Free",
+    "description": "Basic health checks, nutrition guidance, and resident service referrals."
+  },
+  {
+    "id": 2,
+    "name": "Riverside Cleanup Drive",
+    "date": "2026-06-24",
+    "category": "Environment",
+    "location": "Riverside Park",
+    "seats": 42,
+    "fee": "Free",
+    "description": "Volunteer-led cleanup with city-provided safety kits and refreshments."
+  },
+  {
+    "id": 3,
+    "name": "Evening Folk Music Stage",
+    "date": "2026-07-02",
+    "category": "Culture",
+    "location": "North Hall",
+    "seats": 18,
+    "fee": "Rs. 150",
+    "description": "A family-friendly local artist showcase with reserved seating."
+  },
+  {
+    "id": 4,
+    "name": "Digital Skills Workshop",
+    "date": "2026-07-05",
+    "category": "Learning",
+    "location": "Civic Library",
+    "seats": 16,
+    "fee": "Rs. 250",
+    "description": "Hands-on training for online services, forms, and safe account setup."
+  },
+  {
+    "id": 5,
+    "name": "Past Heritage Talk",
+    "date": "2026-05-12",
+    "category": "Culture",
+    "location": "Civic Library",
+    "seats": 30,
+    "fee": "Free",
+    "description": "Past event kept in data to demonstrate date filtering."
+  },
+  {
+    "id": 6,
+    "name": "Full Composting Session",
+    "date": "2026-06-18",
+    "category": "Environment",
+    "location": "Riverside Park",
+    "seats": 0,
+    "fee": "Free",
+    "description": "Full event kept in data to demonstrate seat filtering."
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "name": "local-community-event-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static community event portal for Module 1 HTML5, CSS3, JavaScript, and Bootstrap 5 exercises.",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "sass:build": "sass scss/custom.scss styles.compiled.css"
+  },
+  "devDependencies": {
+    "bootstrap": "^5.3.3",
+    "sass": "^1.77.0"
+  }
+}
